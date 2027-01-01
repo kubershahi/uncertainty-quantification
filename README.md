@@ -1,5 +1,12 @@
 # Uncertainty Quantification for Medical Image Registration
 
+![Python](https://img.shields.io/badge/Python-3.9+-3776AB?logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-EE4C2C?logo=pytorch&logoColor=white)
+![Registration](https://img.shields.io/badge/Registration-UniGradICON-6E40C9)
+![Dataset](https://img.shields.io/badge/Dataset-HCP%20%7C%20IXI-4C9A2A)
+![UCSD](https://img.shields.io/badge/UCSD-BIAG-FFCD00)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green)](LICENSE)
+
 **Result:** on 147 held-out HCP test volumes, the 3D U-Net's predicted error maps correlate with UniGradICON's true per-voxel registration error at r = 0.874 (MAE 0.338 voxels).
 
 ## Contents
